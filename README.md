@@ -1,1 +1,0 @@
-# Lenzod-apk-duzenle
